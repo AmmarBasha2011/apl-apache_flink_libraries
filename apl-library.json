@@ -1,20 +1,20 @@
 {
-  "name": "apache_flink_libraries",
-  "package": "apache-flink-libraries",
-  "version": "1.0.0",
-  "title": "مكتبة apache_flink_libraries — مكتبة pyflink للغة APL للغة APL",
-  "description": "مكتبة pyflink للغة APL. كلمات عربية للغة APL تلف حزمة pyflink.",
-  "entry": "apache_flink_libraries_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "apache-flink-libraries"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "apache_flink_libraries"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-apache_flink_libraries"
+ "name": "apache_flink_libraries",
+ "package": "apache-flink-libraries",
+ "version": "1.0.0",
+ "title": "مكتبة apache_flink_libraries للغة APL",
+ "description": "مكتبة pyflink للغة APL. كلمات عربية للغة APL تلف حزمة pyflink.",
+ "entry": "apache_flink_libraries_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "apache-flink-libraries"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "apache_flink_libraries"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-apache_flink_libraries"
 }
